@@ -1,7 +1,6 @@
 # Hey, I'm Tabrej Alam 👋
 
-🚀 DevOps Trainee | AWS · Docker · Python · CI/CD  
-📍 Greater Noida, UP, India  
+🚀 DevOps Trainee | AWS · Docker · Python · CI/CD    
 📩 Open to Trainee / Intern / Junior DevOps roles — **Immediate Joiner**
 
 ---
