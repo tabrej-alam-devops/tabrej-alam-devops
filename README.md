@@ -1,7 +1,7 @@
 # Hey, I'm Tabrej Alam 👋
 
 🚀 DevOps Trainee | AWS · Docker · Python · CI/CD  
-📍 Greater Noida, UP, India    
+📍 Greater Noida, UP, India  
 📩 Open to Trainee / Intern / Junior DevOps roles — **Immediate Joiner**
 
 ---
@@ -27,7 +27,7 @@
 - Runs inside Docker on AWS EC2 with **auto-restart via cron job**
 - Volume-mounted log persistence — fault-tolerant by design
 
-🔗 [Live Dashboard](http://3.110.33.226:8080) · [GitHub Repo](https://github.com/alamtawrejkhan-hub/log-monitor-project)
+🔗 [Live Dashboard](http://3.110.33.226:8080) · [GitHub Repo](https://github.com/tabrej-alam-devops/my-devops-project)
 
 ---
 
@@ -50,32 +50,17 @@
 
 ## 📊 GitHub Stats
 
-![Tabrej's GitHub Stats](https://github-readme-stats.vercel.app/api?username=alamtawrejkhan-hub&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=alamtawrejkhan-hub&layout=compact&theme=tokyonight&hide_border=true)
+![Tabrej's GitHub Stats](https://github-readme-stats.vercel.app/api?username=tabrej-alam-devops&show_icons=true&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tabrej-alam-devops&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
 ## 📬 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Tabrej_Alam-blue?style=flat&logo=linkedin)](https://linkedin.com/in/tabrej-alam)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Tabrej_Alam-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/tabrej-alam-b1179b339)
 [![Email](https://img.shields.io/badge/Email-alamtawrejkhan@gmail.com-red?style=flat&logo=gmail)](mailto:alamtawrejkhan@gmail.com)
 [![Live Project](https://img.shields.io/badge/Live-Dashboard-brightgreen?style=flat&logo=amazonaws)](http://3.110.33.226:8080)
 
 ---
 
-⚡ *"I don't just learn DevOps — I deploy it."*## Hi there 👋
-
-<!--
-**tabrej-alam-devops/tabrej-alam-devops** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+⚡ *"I don't just learn DevOps — I deploy it."*
